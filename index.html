@@ -1,0 +1,526 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Luxcard - The Future of Your Wallet&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.googleapis.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body{font-family:'Inter',sans-serif;background-color:#000;color:#F5F5F7;overflow-x:hidden}.sticky-container{height:400vh}.card-container{perspective:1000px}.card-anim{position:absolute;width:45%;max-width:480px;aspect-ratio:1.586;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;will-change:transform;background-size:cover;background-position:center}@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeOut{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(-20px)}}.fade-in{animation:fadeIn 1s ease-out forwards}.page-transition-out{animation:fadeOut .5s ease-in forwards}.page-transition-in{animation:fadeIn .5s ease-out forwards}.reveal{opacity:0;transform:translateY(50px);transition:opacity 1.2s cubic-bezier(.25,.1,.25,1),transform 1.2s cubic-bezier(.25,.1,.25,1)}.reveal.visible{opacity:1;transform:translateY(0)}.form-input{background-color:#1a1a1a;border:1px solid #333;color:#f5f5f7;border-radius:.5rem;padding:.75rem 1rem;transition:border-color .3s,box-shadow .3s}.form-input:focus{outline:none;border-color:#3b82f6;box-shadow:0 0 0 2px rgba(59,130,246,.4)}.material-card{transition:transform .3s ease,box-shadow .3s ease}.material-card:hover{transform:translateY(-10px);box-shadow:0 20px 25px -5px rgba(0,0,0,.5),0 10px 10px -5px rgba(0,0,0,.4)}.design-step{animation:fadeIn .6s ease-out forwards}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-inner {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform-style:preserve-3d;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-face{</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-backface-visibility:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backface-visibility:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-size:cover;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius:1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid rgba(255, 255, 255, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 30px rgba(0,0,0,0.4);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-front {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateZ(3px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-back {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: rotateY(180deg) translateZ(3px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.realistic-card-front, .card-front, .card-back {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform-style: preserve-3d;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-chip{position:absolute;top:20%;left:10%;width:15%;height:auto;aspect-ratio:1.25/1}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-bank-logo{position:absolute;top:8%;right:8%;font-size:clamp(12px, 1.2vw, 18px);font-weight:600;color:rgba(255,255,255,.8);text-shadow:0 1px 3px rgba(0,0,0,.3)}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-holder-name{position:absolute;bottom:15%;left:10%;font-size:clamp(14px, 1.5vw, 22px);font-weight:500;letter-spacing:.05em;text-transform:uppercase;}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-number{position:absolute;bottom:28%;left:10%;font-size:clamp(12px, 1.3vw, 20px);font-family:monospace;letter-spacing:.1em}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.magnetic-stripe {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 15%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 20%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #111;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.signature-strip {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 45%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 10%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 80%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 15%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: flex-end;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-right: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>#cvv {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #000;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.silver-lines-overlay {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: repeating-linear-gradient(45deg, rgba(255,255,255,0), rgba(255,255,255,0) 10px, rgba(255,255,255,0.08) 10px, rgba(255,255,255,0.08) 12px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>mix-blend-mode: overlay;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.background-glow {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>filter: blur(120px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: -1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-material-black { background: linear-gradient(45deg, #111, #333); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-material-gold { background: linear-gradient(45deg, #D4AF37, #F0E68C, #B8860B, #DAA520); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-material-silver { background: linear-gradient(45deg, #8d99ae, #edf2f4); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.placement-radio:checked + label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #3b82f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body class="antialiased"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- This div wraps the main landing page content for easy show/hide --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="main-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Header --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;header id="header" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;nav class="container mx-auto px-6 py-4 flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold tracking-wider"&gt;LUXCARD&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="hidden md:flex items-center space-x-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#features" class="text-gray-300 hover:text-white transition-colors"&gt;Features&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#materials" class="text-gray-300 hover:text-white transition-colors"&gt;Materials&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;a href="#cta" class="design-btn bg-white text-black font-semibold px-4 py-2 rounded-full hover:bg-gray-200 transition-colors"&gt;Order Now&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="md:hidden"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Hero Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section class="h-screen flex flex-col justify-center items-center text-center relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="absolute inset-0 bg-black opacity-50"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="z-10 px-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-tight fade-in" style="animation-delay: 0.2s;"&gt;The Weight of Success.&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="mt-4 text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto fade-in" style="animation-delay: 0.6s;"&gt;Crafted from solid metal. Designed by you. A statement in your hand.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Main Card Animation Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="sticky-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="sticky top-0 h-screen flex flex-col items-center overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="animation-text-container" class="absolute top-[15%] md:top-[20%] text-center px-6 w-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h2 id="animation-text" class="text-4xl md:text-6xl font-bold transition-opacity duration-500"&gt;Engineered for Impact.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card-container w-full h-full flex items-center justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-1" class="card-anim"&gt;&lt;div class="realistic-card-front card-material-black"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;YOUR NAME&lt;/div&gt;&lt;div class="card-number"&gt;LUXCARD&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-2" class="card-anim"&gt;&lt;div class="realistic-card-front card-material-gold"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;YOUR NAME&lt;/div&gt;&lt;div class="card-number"&gt;LUXCARD&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="card-3" class="card-anim"&gt;&lt;div class="realistic-card-front card-material-silver"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;YOUR NAME&lt;/div&gt;&lt;div class="card-number"&gt;YOUR STATEMENT&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Sections: Cool Features, Original Features --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="cool-features" class="py-20 lg:py-32 bg-[#111]"&gt;&lt;div class="container mx-auto px-6"&gt;&lt;div class="text-center mb-16"&gt;&lt;h2 class="text-4xl md:text-6xl font-bold reveal"&gt;Redefining the Card.&lt;/h2&gt;&lt;p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto reveal" style="transition-delay: 150ms;"&gt;More than metal. It's technology, security, and a statement.&lt;/p&gt;&lt;/div&gt;&lt;div class="grid md:grid-cols-3 gap-8 text-center"&gt;&lt;div class="reveal p-8 bg-black rounded-2xl border border-gray-800/50"&gt;&lt;svg class="w-12 h-12 mx-auto mb-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;h3 class="text-2xl font-semibold mb-2"&gt;Tap to Share&lt;/h3&gt;&lt;p class="text-gray-400"&gt;Integrated NFC technology lets you share your contact details, website, or social profile with a simple tap.&lt;/p&gt;&lt;/div&gt;&lt;div class="reveal p-8 bg-black rounded-2xl border border-gray-800/50" style="transition-delay: 200ms;"&gt;&lt;svg class="w-12 h-12 mx-auto mb-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;h3 class="text-2xl font-semibold mb-2"&gt;Your Design, Etched Forever&lt;/h3&gt;&lt;p class="text-gray-400"&gt;From intricate logos to QR codes, our fiber lasers create a design that's as permanent as your ambition.&lt;/p&gt;&lt;/div&gt;&lt;div class="reveal p-8 bg-black rounded-2xl border border-gray-800/50" style="transition-delay: 400ms;"&gt;&lt;svg class="w-12 h-12 mx-auto mb-4 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"&gt;&lt;/path&gt;&lt;/svg&gt;&lt;h3 class="text-2xl font-semibold mb-2"&gt;Premium Unboxing&lt;/h3&gt;&lt;p class="text-gray-400"&gt;Every Luxcard arrives in a presentation box designed to create an experience of pure quality from the very first touch.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="features" class="py-20 lg:py-32"&gt;&lt;div class="container mx-auto px-6 space-y-24"&gt;&lt;div class="reveal grid md:grid-cols-2 gap-12 items-center"&gt;&lt;div class="text-center md:text-left"&gt;&lt;h3 class="text-3xl md:text-5xl font-bold"&gt;Built to Last a Lifetime.&lt;/h3&gt;&lt;p class="mt-4 text-lg text-gray-400"&gt;Forged from premium stainless steel and titanium, your Luxcard resists scratches, bends, and the wear of daily life.&lt;/p&gt;&lt;/div&gt;&lt;div&gt;&lt;img src="https://placehold.co/800x600/222/fff?text=Durability" alt="Metal card durability demonstration" class="rounded-2xl shadow-2xl"&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="reveal grid md:grid-cols-2 gap-12 items-center"&gt;&lt;div class="md:order-2 text-center md:text-left"&gt;&lt;h3 class="text-3xl md:text-5xl font-bold"&gt;Precision in Every Detail.&lt;/h3&gt;&lt;p class="mt-4 text-lg text-gray-400"&gt;Our state-of-the-art fiber lasers etch your design with microscopic accuracy.&lt;/p&gt;&lt;/div&gt;&lt;div class="md:order-1"&gt;&lt;img src="https://placehold.co/800x600/222/fff?text=Precision+Etching" alt="Close-up of laser etching on a metal card" class="rounded-2xl shadow-2xl"&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- Materials Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="materials" class="py-20 lg:py-32 bg-[#111]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="container mx-auto px-6 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="reveal"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;h2 class="text-4xl md:text-6xl font-bold"&gt;Choose Your Metal.&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto"&gt;From sleek Matte Black to sophisticated Gold, select the material that defines your brand.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="reveal material-card aspect-[1.586/1]" data-material="black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="realistic-card-front card-material-black h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;MATTE BLACK&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Matte Black&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-gray-400 mt-2"&gt;Understated, modern, and always in style.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="reveal material-card aspect-[1.586/1]" data-material="gold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="realistic-card-front card-material-gold h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;STAINLESS GOLD&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Stainless Gold&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-gray-400 mt-2"&gt;A timeless symbol of luxury and achievement.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="reveal material-card aspect-[1.586/1]" data-material="silver"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="realistic-card-front card-material-silver h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;BRUSHED SILVER&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Brushed Silver&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-gray-400 mt-2"&gt;Elegant, clean, and technologically advanced.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- CTA Section --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section id="cta" class="py-20 lg:py-32"&gt;&lt;div class="container mx-auto px-6 text-center"&gt;&lt;div class="reveal"&gt;&lt;h2 class="text-4xl md:text-6xl font-bold"&gt;Ready to Make Your Mark?&lt;/h2&gt;&lt;p class="mt-4 text-lg text-gray-400 max-w-2xl mx-auto"&gt;Start designing your custom metal card today.&lt;/p&gt;&lt;button class="design-btn mt-8 bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-blue-500 transition-all transform hover:scale-105"&gt;Design Your Card&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;footer class="py-12 bg-black"&gt;&lt;div class="container mx-auto px-6 text-center text-gray-500"&gt;&lt;p&gt;&amp;copy; 2025 Luxcard. All rights reserved.&lt;/p&gt;&lt;div class="mt-4 flex justify-center space-x-6"&gt;&lt;a href="#" class="hover:text-gray-300"&gt;Privacy Policy&lt;/a&gt;&lt;a href="#" class="hover:text-gray-300"&gt;Terms of Service&lt;/a&gt;&lt;a href="#" class="hover:text-gray-300"&gt;Contact&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- This is the new multi-step Design Form Page, hidden by default --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="design-process-container" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;section class="min-h-screen flex flex-col items-center justify-center py-12 px-4 sm:px-6 lg:px-8 relative overflow-hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Background Glows --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="background-glow top-[-20%] left-[-20%] w-[500px] h-[500px] bg-blue-500/10"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="background-glow bottom-[-20%] right-[-20%] w-[500px] h-[500px] bg-purple-500/10"&gt;&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="max-w-7xl w-full z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Step 1: Personal Info --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="step-1" class="design-step"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="relative text-center mb-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;button id="back-to-main" class="text-gray-400 hover:text-white transition-colors absolute top-0 left-0"&gt;&amp;larr; Back to Home&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 class="text-4xl md:text-6xl font-extrabold text-white"&gt;Create Your Luxcard&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-4 text-lg text-gray-400"&gt;Your details will appear on the card in real-time.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="grid md:grid-cols-2 gap-12 items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;form id="info-form" class="space-y-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input id="full-name" name="full-name" type="text" required class="form-input w-full" placeholder="Full Name"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input id="company-name" name="company-name" type="text" class="form-input w-full" placeholder="Title / Company Name (Optional)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input id="email-address" name="email" type="email" autocomplete="email" required class="form-input w-full" placeholder="Email address"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button type="submit" class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-lg font-medium rounded-full text-white bg-blue-600 hover:bg-blue-700"&gt;Continue to Material Selection&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="aspect-[1.586/1]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div id="live-preview-card" class="realistic-card-front card-material-black h-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="live-card-holder-name" class="card-holder-name"&gt;YOUR NAME&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="live-card-number" class="card-number"&gt;YOUR TITLE&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Step 2: Material Selection --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="step-2" class="design-step hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;button class="back-btn mb-8 text-gray-400 hover:text-white transition-colors absolute top-8 left-0" data-target="0"&gt;&amp;larr; Back&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 class="text-4xl md:text-6xl font-extrabold text-white"&gt;Choose Your Material&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-4 text-lg text-gray-400"&gt;Select the metal that best represents you.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="material-card cursor-pointer aspect-[1.586/1]" data-material="black"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="realistic-card-front card-material-black h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;MATTE BLACK&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Matte Black&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="material-card cursor-pointer aspect-[1.586/1]" data-material="gold"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="realistic-card-front card-material-gold h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;STAINLESS GOLD&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Stainless Gold&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="material-card cursor-pointer aspect-[1.586/1]" data-material="silver"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="realistic-card-front card-material-silver h-full"&gt;&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;&lt;div class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;&lt;div class="card-holder-name"&gt;BRUSHED SILVER&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-center text-2xl font-semibold mt-4"&gt;Brushed Silver&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Step 3: Design Input --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="step-3" class="design-step hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>&lt;div class="max-w-3xl w-full space-y-8 mx-auto relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;button class="back-btn mb-8 text-gray-400 hover:text-white transition-colors absolute top-0 left-0" data-target="1"&gt;&amp;larr; Back&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 class="text-center text-4xl md:text-6xl font-extrabold text-white"&gt;Describe Your Vision&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-2 text-center text-lg text-gray-400"&gt;Tell us what you want on your card. Mention logos, text, or styles.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;form id="design-pref-form"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;textarea id="design-preference" rows="4" class="form-input w-full text-lg" placeholder="e.g., 'A minimalist lion logo in the center with my company name underneath.'"&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="mt-6 flex justify-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;button type="submit" id="generate-design-btn" class="bg-blue-600 text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-blue-500 transition-all transform hover:scale-105 disabled:bg-gray-500 disabled:scale-100" disabled&gt;Generate My Design&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Step 4: Live Preview --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="step-4" class="design-step hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>&lt;div class="text-center relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button class="back-btn mb-8 text-gray-400 hover:text-white transition-colors absolute top-8 left-0" data-target="2"&gt;&amp;larr; Back&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 class="text-4xl md:text-6xl font-extrabold text-white"&gt;Your Luxcard Preview&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-2 text-lg text-gray-400"&gt;Here is your final design.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div id="final-preview-container" class="mt-12 grid md:grid-cols-2 gap-8 items-center" style="perspective: 3000px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="aspect-[1.586/1]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div id="final-card-front" class="realistic-card-front h-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;svg class="card-chip" viewBox="0 0 60 48" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;&lt;path d="M0 8C0 3.58172 3.58172 0 8 0H52C56.4183 0 60 3.58172 60 8V40C60 44.4183 56.4183 48 52 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="url(#chip-gradient)"/&gt;&lt;rect x="20" y="4" width="20" height="40" fill="#D4AF37" fill-opacity="0.3"/&gt;&lt;path d="M20 4H40V44H20V4Z" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M20 24H0" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;path d="M60 24H40" stroke="#D4AF37" stroke-width="1.5"/&gt;&lt;defs&gt;&lt;linearGradient id="chip-gradient" x1="0" y1="0" x2="60" y2="48" gradientUnits="userSpaceOnUse"&gt;&lt;stop stop-color="#C0C0C0"/&gt;&lt;stop offset="1" stop-color="#F0F0F0"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="silver-lines-overlay"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="final-card-bank-logo" class="card-bank-logo"&gt;LUX BANK&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="final-card-holder-name-front" class="card-holder-name"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="final-card-number-front" class="card-number"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                             </span>&lt;div class="aspect-[1.586/1]"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div id="final-card-back" class="realistic-card-front h-full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="magnetic-stripe"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="signature-strip"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;span id="cvv"&gt;123&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="final-card-holder-name-back" class="card-holder-name"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="final-card-number-back" class="card-number"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-8 flex justify-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button id="confirm-order-btn" class="bg-green-600 text-white font-bold text-lg px-8 py-4 rounded-full hover:bg-green-500"&gt;Confirm Order&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.addEventListener('DOMContentLoaded', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- State Management for Design Process ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const designState = {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>fullName: '',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>companyName: '',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>material: '',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>designPreference: '',</p>
+<p class="p1"><span class="Apple-converted-space">            </span>detailsPlacement: 'front'</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Element Selectors ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const mainContent = document.getElementById('main-content');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const designProcessContainer = document.getElementById('design-process-container');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const designButtons = document.querySelectorAll('.design-btn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const backToMainButton = document.getElementById('back-to-main');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const backButtons = document.querySelectorAll('.back-btn');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const steps = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('step-1'),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('step-2'),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('step-3'),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('step-4')</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Navigation Logic ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const showPage = (pageToShow) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const pageToHide = pageToShow === 'main' ? designProcessContainer : mainContent;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pageToHide.classList.add('page-transition-out');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pageToHide.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>pageToHide.classList.remove('page-transition-out');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>const targetPage = pageToShow === 'main' ? mainContent : designProcessContainer;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>targetPage.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>targetPage.classList.add('page-transition-in');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>window.scrollTo(0, 0);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 500);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const goToStep = (stepIndex) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>steps.forEach((step, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>step.classList.toggle('hidden', index !== stepIndex);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>designButtons.forEach(btn =&gt; btn.addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showPage('design');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>goToStep(0);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}));</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>backToMainButton.addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showPage('main');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>backButtons.forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btn.addEventListener('click', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const targetStep = parseInt(e.currentTarget.dataset.target, 10);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>goToStep(targetStep);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Step 1: Info Form &amp; Live Preview ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const infoForm = document.getElementById('info-form');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const liveCardHolderName = document.getElementById('live-card-holder-name');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const liveCardNumber = document.getElementById('live-card-number');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>infoForm.addEventListener('input', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const { name, value } = e.target;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (name === 'full-name') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>designState.fullName = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>liveCardHolderName.textContent = value || 'YOUR NAME';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (name === 'company-name') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>designState.companyName = value;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>liveCardNumber.textContent = value || 'YOUR TITLE';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>infoForm.addEventListener('submit', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>goToStep(1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Step 2: Material Selection ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.querySelectorAll('.material-card').forEach(card =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>card.addEventListener('click', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>designState.material = card.dataset.material;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>goToStep(2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Step 3: Design Preference ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const designPreferenceInput = document.getElementById('design-preference');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const generateDesignBtn = document.getElementById('generate-design-btn');</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>designPreferenceInput.addEventListener('input', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>generateDesignBtn.disabled = designPreferenceInput.value.length &lt;= 10;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('design-pref-form').addEventListener('submit', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>designState.designPreference = designPreferenceInput.value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>generateCardPreview();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>goToStep(3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Step 4: Final Preview ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalPreviewContainer = document.getElementById('final-preview-container');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalCardFront = document.getElementById('final-card-front');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const finalCardBack = document.getElementById('final-card-back');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>finalPreviewContainer.addEventListener('mousemove', (e) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const rect = finalPreviewContainer.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const x = e.clientX - rect.left;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const midX = rect.width / 2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const rotateY = (x - midX) / midX * 25;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardFront.style.transform = `rotateY(${rotateY}deg)`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardBack.style.transform = `rotateY(${rotateY}deg)`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>finalPreviewContainer.addEventListener('mouseleave', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardFront.style.transform = 'rotateY(0deg)';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardBack.style.transform = 'rotateY(0deg)';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const generateCardPreview = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const materialClasses = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>black: 'card-material-black',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>gold: 'card-material-gold',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>silver: 'card-material-silver'</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardFront.className = 'realistic-card-front h-full ' + materialClasses[designState.material];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalCardBack.className = 'realistic-card-front h-full ' + materialClasses[designState.material];</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('final-card-holder-name-front').textContent = designState.fullName;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('final-card-number-front').textContent = designState.companyName;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('confirm-order-btn').addEventListener('click', () =&gt; alert('Thank you for your order! (This is a demo)'));</p>
+<p class="p2"><br></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- Landing Page Animations ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const header = document.getElementById('header');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const stickyContainer = document.querySelector('.sticky-container');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const animationText = document.getElementById('animation-text');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const cards = [</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-1'),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-2'),</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-3')</p>
+<p class="p1"><span class="Apple-converted-space">        </span>];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const animationTexts = ["Engineered for Impact.", "Unmatched Quality.", "Your Statement."];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('scroll', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">             </span>if (mainContent.classList.contains('hidden')) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (window.scrollY &gt; 50) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>header.classList.add('bg-black/80', 'backdrop-blur-sm');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>header.classList.remove('bg-black/80', 'backdrop-blur-sm');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function handleScrollAnimation() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(mainContent.classList.contains('hidden')) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const scrollableHeight = stickyContainer.offsetHeight - window.innerHeight;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const scrollTop = window.scrollY - stickyContainer.offsetTop;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (scrollTop &gt;= 0 &amp;&amp; scrollTop &lt;= scrollableHeight) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>let progress = scrollTop / scrollableHeight;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>progress = Math.max(0, Math.min(1, progress));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const phase = Math.min(cards.length - 1, Math.floor(progress * cards.length));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (animationText.innerText !== animationTexts[phase]) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>animationText.style.opacity = 0;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>animationText.innerText = animationTexts[phase];</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>animationText.style.opacity = 1;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}, 300);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>cards.forEach((card, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>const cardStartProgress = index / cards.length;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>let cardProgress = (progress - cardStartProgress) / (1/cards.length);</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>cardProgress = Math.max(0, Math.min(1, cardProgress));</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (progress &gt;= cardStartProgress) {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>card.style.transform = `translateY(${-index*10}px) scale(${1-(index*.05)}) rotateY(0deg)`;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>card.style.zIndex = index;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>card.style.transform = `translateY(100vh) scale(0.8) rotateY(-45deg)`;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>card.style.zIndex = index;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>if (index === phase) {</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>card.style.transform = `translateY(${-index*10-(1-cardProgress)*50}px) scale(${1-(index*.05)+cardProgress*.1}) rotateY(${-45+cardProgress*45}deg)`;</p>
+<p class="p1"><span class="Apple-converted-space">                         </span>card.style.zIndex = 100;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('scroll', handleScrollAnimation);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>handleScrollAnimation();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const revealElements = document.querySelectorAll('.reveal');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const observer = new IntersectionObserver((entries) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>entries.forEach(entry =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (entry.isIntersecting) entry.target.classList.add('visible');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}, { threshold: 0.1 });</p>
+<p class="p1"><span class="Apple-converted-space">        </span>revealElements.forEach(el =&gt; observer.observe(el));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
